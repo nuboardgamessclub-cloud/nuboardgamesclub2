@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game Club — Home</title>
+
+    <!-- Google Fonts: Caveat Brush for the cursive display, Poppins + Inter for UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Shared stylesheet — all styling lives in one file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ======================================================================
+         NAVIGATION BAR
+         (Shared layout — update links here AND on every other page)
+         ====================================================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="nav-logo-icon">🎲</span>
+                Board Game Club
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle menu"
+                    onclick="document.getElementById('navLinks').classList.toggle('show')">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="videos.html">Promo Videos</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- ======================================================================
+         HERO SECTION
+         Left: eyebrow label, big cursive headline, subtitle, 3 CTA buttons
+         Right: framed panel containing the 6 department cards
+         ====================================================================== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+
+                <!-- LEFT -->
+                <div class="hero-text">
+                    <!-- Small eyebrow tag with orange dot -->
+                    <div class="hero-eyebrow">
+                        <span class="hero-eyebrow-dot"></span>
+                        Welcome to the Community
+                    </div>
+
+                    <!-- Big cursive headline. Edit the words freely.
+                         Wrap any word in <span class="accent-word">...</span> for
+                         the orange highlight with the amber underline. -->
+                    <h1 class="display-font hero-title">
+                        Where Every Game Night Becomes an
+                        <span class="accent-word">Adventure</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Discover, play, and share the best board games with a passionate
+                        community of players. From quick card games to epic strategy battles —
+                        there's always a seat at the table.
+                    </p>
+
+                    <!-- THREE CTA BUTTONS -->
+                    <div class="hero-buttons">
+                        <a href="games.html"  class="btn btn-primary">Browse Games</a>
+                        <a href="videos.html" class="btn btn-secondary">Watch Videos</a>
+                        <a href="events.html" class="btn btn-accent">View Events</a>
+                    </div>
+                </div>
+
+                <!-- RIGHT: framed department panel with 6 cards -->
+                <div class="department-frame">
+                    <div class="department-grid">
+
+                        <div class="department-panel">
+                            <span class="department-icon">🎯</span>
+                            <h4>Game Masters</h4>
+                            <p>35 members</p>
+                        </div>
+
+                        <div class="department-panel">
+                            <span class="department-icon">🤝</span>
+                            <h4>HR</h4>
+                            <p>9 members</p>
+                        </div>
+
+                        <div class="department-panel">
+                            <span class="department-icon">📣</span>
+                            <h4>PR</h4>
+                            <p>3 members</p>
+                        </div>
+
+                        <div class="department-panel">
+                            <span class="department-icon">🎉</span>
+                            <h4>Event</h4>
+                            <p>5 members</p>
+                        </div>
+
+                        <div class="department-panel">
+                            <span class="department-icon">💰</span>
+                            <h4>Treasurer</h4>
+                            <p>10 members</p>
+                        </div>
+
+                        <div class="department-panel">
+                            <span class="department-icon">🐉</span>
+                            <h4>RPG Masters</h4>
+                            <p>6 members</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======================================================================
+         ABOUT / INTRODUCTION
+         ====================================================================== -->
+    <section class="about">
+        <div class="container">
+            <div class="about-grid">
+
+                <!-- IMAGE — replace src below with your own photo. Container is
+                     fixed aspect-ratio so any image size will fit. -->
+                <div class="about-image">
+                    <img src="Gemini_Generated_Image_4gf4q94gf4q94gf4.png" alt="Friends playing a board game"
+                         onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg, #FF6B2C, #FFC24B)'; this.parentElement.innerHTML='<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:6rem;&quot;>🎲</div>';">
+                </div>
+
+                <div class="about-text">
+                    <span class="section-title-tag">About Us</span>
+                    <h2>A community built around the joy of play</h2>
+                    <p>
+                        Board Game Club brings together players of every level — from complete
+                        beginners to seasoned tacticians. We believe great games are best
+                        enjoyed in great company.
+                    </p>
+                    <p>
+                        Strategy, party games, immersive roleplaying, or classic family
+                        favourites — whatever you love, you'll find friends here who share
+                        your passion.
+                    </p>
+                    <a href="events.html" class="btn btn-outline">Join Our Community</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======================================================================
+         FEATURED GAMES — 3-card preview
+         ====================================================================== -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-title-tag">Featured</span>
+                <h2>Games Our Community Loves</h2>
+                <p>Here's a small taste of what you'll find at our next meetup — see the full list on the Games page.</p>
+            </div>
+
+            <div class="featured-grid">
+
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-strategy">Strategy</span>
+                        <img src="https://play-lh.googleusercontent.com/e2gT3SVCxXpdcolpok3saqaj4kYWGi5W0uFGcUbFkb4dEQ8qeJ_9gyeXMh0ay2EdXQ" alt="Catan"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#FF6B2C,#FFC24B)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🏝️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Catan</h3>
+                        <p>Trade, build, and settle the island in this classic strategy game for 3–4 players.</p>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-strategy">Strategy</span>
+                        <img src="https://play-lh.googleusercontent.com/xaCXcHDL8OCAZNSbX4iTfISwRqk5oVZY4z4q7E2i_GFWlCabT6FXGSLs7ruBma4eig" alt="Codenames"
+                         style="width:100%; height:100%; object-fit:cover; object-position:center;"
+
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#B85EBC,#4A7FC7)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🕵️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Exploding Kittens</h3>
+                        <p>A fast, chaotic card game where players try to avoid drawing an exploding kitten. Use action cards to survive and eliminate others..</p>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card-image">   
+                        <span class="game-card-genre genre-rpg">Strategy</span>
+                        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/d2be1031126119.5605940d55ff5.jpg" alt="Dungeons & Dragons"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#E74C3C,#FF6B2C)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🐉</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Game Of Thrones</h3>
+                        <p>A strategy game where players control houses and fight for the Iron Throne. Alliances and betrayal decide who wins.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <div style="text-align: center; margin-top: var(--spacing-md);">
+                <a href="games.html" class="btn btn-outline">See All Games</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======================================================================
+         CALL TO ACTION
+         ====================================================================== -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to roll the dice?</h2>
+            <p>Whether you want to play, host, or just hang out — there's a seat at the table for you.</p>
+            <a href="events.html" class="btn btn-primary">Find Our Next Event</a>
+        </div>
+    </section>
+
+
+    <!-- ======================================================================
+         FOOTER
+         ====================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+
+                <div class="footer-col">
+                    <h4>🎲 Board Game Club</h4>
+                    <p>A welcoming home for everyone who loves great games and great company.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="games.html">Games</a><br>
+                        <a href="videos.html">Promo Videos</a><br>
+                        <a href="events.html">Events</a>
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                   Our Telegram Channel:
+            <a href="https://t.me/nu_boardgames" target="_blank">
+                https://t.me/nu_boardgames
+            </a>
+            <p>Our Instagram Page: </p>
+            <a href="https://instagram.com/nu.boardgames" target="_blank">
+                nu.boardgames
+            </a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 NU Board Games Club. 
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

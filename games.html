@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game Club — Games</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         NAVIGATION BAR
+         ===================================================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="nav-logo-icon">🎲</span>
+                Board Game Club
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu"
+                    onclick="document.getElementById('navLinks').classList.toggle('show')">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" class="active">Games</a></li>
+                <li><a href="videos.html">Promo Videos</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- =====================================================================
+         PAGE HEADER
+         ===================================================================== -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="display-font">Our Game Collection</h1>
+            <p>Twelve of the games you'll find at our table — from quick party classics to deep strategy marathons.</p>
+        </div>
+    </header>
+
+
+    <!-- =====================================================================
+         GAMES GRID — 12 CARDS
+
+         HOW TO EDIT A GAME CARD:
+         1. <h3>Name</h3>                                  → game title
+         2. <span class="game-card-genre genre-XXX">       → one of:
+              genre-strategy, genre-party, genre-family,
+              genre-cooperative, genre-rpg, genre-classic
+         3. <img src="images/..."> → your image path (any size works)
+         4. <p>Description</p>                             → short blurb
+         ===================================================================== -->
+    <section>
+        <div class="container">
+            <div class="games-grid">
+
+                <!-- GAME 1 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-strategy">Strategy</span>
+                        <img src="https://play-lh.googleusercontent.com/e2gT3SVCxXpdcolpok3saqaj4kYWGi5W0uFGcUbFkb4dEQ8qeJ_9gyeXMh0ay2EdXQ"
+     alt="Catan"
+    
+     onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#FF6B2C,#FFC24B)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🏝️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Catan</h3>
+                        <p>Settle the island, trade resources, and outmanoeuvre rivals in this legendary strategy game.</p>
+                      
+                    </div>
+                </article>
+
+                <!-- GAME 2 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-classic">Mafia-like</span>
+                        <img src="https://135243311.cdn6.editmysite.com/uploads/1/3/5/2/135243311/EF5CVP43632LPXYYFYE6I36Q.png" alt="Codenames"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#B85EBC,#4A7FC7)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🕵️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Secret Hitler</h3>
+                        <p>Deceive, debate, and uncover hidden roles in this tense social deduction game.</p>
+                      
+                    </div>
+                </article>
+
+                <!-- GAME 3 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-cooperative">engine-builder</span>
+                        <img src="https://www.thegamesteward.com/cdn/shop/products/century-golem-edition-retail-edition-retail-board-game-plan-b-games-34732912181400.jpg?v=1644459453&width=1500" alt="Dungeons & Dragons"
+                         style="width:100%; height:100%; object-fit:cover; object-position:top;"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#E74C3C,#FF6B2C)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🐉</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Century: Golem edition</h3>
+                        <p>Trade crystals, build clever combos, and outscore rivals in this elegant engine-builder game.</p>
+                    
+                    </div>
+                </article>
+
+                <!-- GAME 4 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-cooperative">Set-Collection</span>
+                        <img src="https://gaming-cdn.com/images/products/14788/orig/splendor-pc-game-steam-cover.jpg?v=1692696616" alt="Pandemic"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4A7FC7,#4AB8A8)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🌍</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Splendor</h3>
+                        <p>Collect gems, build your engine, and attract nobles in this fast-paced strategy game.</p>
+                       
+                    </div>
+                </article>
+
+                <!-- GAME 5 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-rpg">Card-game</span>
+                        <img src="https://play-lh.googleusercontent.com/xaCXcHDL8OCAZNSbX4iTfISwRqk5oVZY4z4q7E2i_GFWlCabT6FXGSLs7ruBma4eig" alt="Ticket to Ride"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4AB8A8,#FFC24B)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🚂</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Exploding Kittens</h3>
+                        <p>Draw cards, avoid explosions, and sabotage rivals in this chaotic party game.</p>
+                       
+                    </div>
+                </article>
+
+                <!-- GAME 6 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-cooperative">Set-collection</span>
+                        <img src="https://cf.geekdo-images.com/0K1AOciqlMVUWFPLTJSiww__opengraph/img/yIW1EWLznW0SOA0-NkfIKz4Kj5w=/fit-in/1200x630/filters:strip_icc()/pic66668.jpg" alt="Carcassonne"
+                         style="width:100%; height:100%; object-fit:cover; object-position:top;"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#FF6B2C,#E74C3C)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🏰</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Ticket to Ride</h3>
+                        <p>Build railways, connect cities, and complete routes in this classic strategy game.</p>
+                       
+                    </div>
+                </article>
+
+                <!-- GAME 7 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-strategy">Strategy</span>
+                        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/d2be1031126119.5605940d55ff5.jpg"" alt="Dixit"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#B85EBC,#E74C3C)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🎨</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Game of Thrones</h3>
+                        <p>Command great houses, forge alliances, and conquer Westeros in this intense strategy game.</p>
+                        
+                    </div>
+                </article>
+
+                <!-- GAME 8 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-cooperative">Cooperative</span>
+                        <img src="https://cf.geekdo-images.com/MEBRXJCPDlRDlCah7qNoyA__opengraph/img/x_GHn_pBZ20qBg2CFnrt36ZREzg=/0x294:1578x1123/fit-in/1200x630/filters:strip_icc()/pic7245178.jpg" alt="Chess"
+                        style="width:106%; height:107%; object-fit:cover; object-position:top;"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#FFC24B,#2A2234)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>♟️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Level 10</h3>
+                        <p>Work together to build sequences and clear levels in this challenging cooperative card game.</p>
+                        
+                    </div>
+                </article>
+
+                <!-- GAME 9 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-party">Card-game</span>
+                        <img src="https://i.ytimg.com/vi/cGzujGfXrlI/maxresdefault.jpg" alt="Gloomhaven"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4A7FC7,#2A2234)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>⚔️</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Muffin Time</h3>
+                        <p>Draw cards, break rules, and survive chaotic twists in this unpredictable party game.</p>
+                  
+                    </div>
+                </article>
+
+                <!-- GAME 10 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-family">Card-game</span>
+                        <img src="https://play-lh.googleusercontent.com/sEylG_Mip21Tq4oNvX1ze0s-QLoJFT_8njRqBaBzJ0jkppMGZN-atDpzVcPMH7box1A" alt="Splendor"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4AB8A8,#B85EBC)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>💎</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Dutch Blitz</h3>
+                        <p>Race in real time, play cards fast, and clear your pile before anyone else in this frantic speed game.</p>
+                        
+                    </div>
+                </article>
+
+                <!-- GAME 11 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-classic">Word Game</span>
+                        <img src="https://www.boardgamesdallas.com/cdn/shop/products/pic4912736_580x.png?v=1588285014" alt="Call of Cthulhu"
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#2A2234,#B85EBC)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🐙</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Monikers</h3>
+                        <p>Guess names, act out clues, and laugh through increasingly silly rounds in this chaotic party game.</p>
+                       
+                    </div>
+                </article>
+
+                <!-- GAME 12 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <span class="game-card-genre genre-rpg">???</span>
+                        <img src="https://img.freepik.com/free-vector/question-mark-symbol-template-modern-style_1017-58651.jpg?semt=ais_hybrid&w=740&q=80" alt="Wingspan"
+                      
+                             onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4AB8A8,#FFC24B)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:4rem;&quot;>🦅</div>');">
+                    </div>
+                    <div class="game-card-content">
+                        <h3>Coming soon...</h3>
+                        <p>Find it out by joining our club!</p>
+                      
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         CTA
+         ===================================================================== -->
+    <section class="cta">
+        <div class="container">
+            <h2>Don't see your favourite?</h2>
+            <p>Bring your own games to our meetups — we love discovering new titles together.</p>
+            <a href="events.html" class="btn btn-primary">Join Our Next Event</a>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>🎲 Board Game Club</h4>
+                    <p>A welcoming home for everyone who loves great games and great company.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="games.html">Games</a><br>
+                        <a href="videos.html">Promo Videos</a><br>
+                        <a href="events.html">Events</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    Our Telegram Channel:
+            <a href="https://t.me/nu_boardgames" target="_blank">
+                https://t.me/nu_boardgames
+            </a>
+            <p>Our Instagram Page: </p>
+            <a href="https://instagram.com/nu.boardgames" target="_blank">
+                nu.boardgames
+            </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NU Board Games Club. 
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

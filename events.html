@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game Club — Events</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         NAVIGATION BAR
+         ===================================================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="nav-logo-icon">🎲</span>
+                Board Game Club
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu"
+                    onclick="document.getElementById('navLinks').classList.toggle('show')">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="videos.html">Promo Videos</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- =====================================================================
+         PAGE HEADER
+         ===================================================================== -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="display-font">Our Events</h1>
+            <p>From casual game nights to thematic festivals, there's always something happening at the club.</p>
+        </div>
+    </header>
+
+
+    <!-- =====================================================================
+         EVENTS INTRO
+         ===================================================================== -->
+    <section class="events-intro">
+        <div class="container">
+            <span class="section-title-tag">What We Do</span>
+            <h2>Come for the games, stay for the community</h2>
+            <p>
+                We host three main types of events throughout the year — each designed
+                to bring people together, help members grow, and create memories worth sharing.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         EVENTS LIST
+
+         Each event = one image box + one text box.
+         Image blocks alternate left/right automatically via CSS.
+
+         HOW TO EDIT AN EVENT:
+         1. Replace the <img src="..."> with your own image path.
+         2. Change <h2> for the event name.
+         3. Rewrite the description <p> paragraphs freely.
+         4. Update the <div class="event-detail"> rows (date, location, capacity, etc.)
+         ===================================================================== -->
+    <section class="events-list">
+        <div class="container">
+
+
+            <!-- =============== EVENT 1: GAME NIGHTS =============== -->
+            <article class="event-block">
+
+                <div class="event-image">
+                    <img src="5447408778338238878.jpg" alt="Game Night"
+                         onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#FF6B2C,#FFC24B)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:6rem;&quot;>🎲</div>');">
+                </div>
+
+                <div class="event-text">
+                    <span class="event-tag">Weekly Event</span>
+                    <h2>Game Nights</h2>
+                    <p>
+                       Our weekly board game night is the perfect way to recharge after a demanding week. Dive into our extensive collection, challenge old friends, or make new ones in a relaxed, welcoming atmosphere.
+                    </p>
+                    <p>
+                        We have over 100 board games in our clubroom, but Saturday is the only day we bring the best of them out for everyone to enjoy. Our Game Masters and RP Game Masters will be there to explain the rules and ensure you have a high-quality experience.
+                    </p>
+                    <p> Whether you’re a student, faculty member, or a guest, you’re more than welcome to drop by, pick up a game, and stay as long as you like!</p>
+
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📅</span>
+                            <span>Every Saturday, 5 PM- 11 PM</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📍</span>
+                            <span>Upper Atrium</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">👥</span>
+                            <span>All welcome</span>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- =============== EVENT 2: TEAMBUILDINGS =============== -->
+            <article class="event-block">
+
+                <div class="event-image">
+                    <img src="5458721013526294215.jpg" alt="Teambuilding"
+                         onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#4AB8A8,#4A7FC7)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:6rem;&quot;>🤝</div>');">
+                </div>
+
+                <div class="event-text">
+                    <span class="event-tag">Monthly Event</span>
+                    <h2>Teambuildings</h2>
+                    <p>
+                        Board games are an ideal way to foster closer connections and strengthen team spirit. If you are a student club, a university department, or any other organization looking to host a teambuilding event, we’ve got you covered!
+                    </p>
+                    <p>
+                        Simply contact us at least 4 days in advance, and we will provide the games along with a few Game Masters to help you facilitate and lead your session. Feel free to tell us the number of participants, the desired game genres, and the overall goals of your meeting, and we will tailor a custom selection to ensure your team has an unforgettable experience.
+                    </p>
+
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📅</span>
+                            <span>By appointment</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📍</span>
+                            <span>Your venue or ours</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">👥</span>
+                            <span>Groups of 8–40</span>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- =============== EVENT 3: THEMATIC FESTIVALS =============== -->
+            <article class="event-block">
+
+                <div class="event-image">
+                    <img src="5447408778338238899.jpg" alt="Thematic Festival"
+                         onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#B85EBC,#E74C3C)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:6rem;&quot;>🎭</div>');">
+                </div>
+
+                <div class="event-text">
+                    <span class="event-tag">Seasonal Event</span>
+                    <h2>Thematic Festivals</h2>
+                    <p>
+                       Adventure Time, Minecraft, Avatar, Middle ages, Halloween... and more! Aside from our weekly game nights, we love to organize special events that help you dive back into your favorite universes and stories from childhood.
+                    </p>
+                    <p>
+                        Each festival runs across a whole weekend, with dedicated tables,
+                        special prizes, themed snacks, and games hand-picked by our game
+                        masters to match the mood. Members and guests from across the
+                        region join in.
+                    </p>
+
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📅</span>
+                            <span>Four times a year</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">📍</span>
+                            <span>Community Centre</span>
+                        </div>
+                        <div class="event-detail">
+                            <span class="event-detail-icon">👥</span>
+                            <span>Open to the public</span>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         CTA
+         ===================================================================== -->
+    <section class="events-intro">
+    <div class="container">
+        <h2>Ready to join the fun?</h2>
+        <p>
+            Drop in at our next event or send us a message — we'd love to meet you.<br>
+
+            Our Telegram Channel:
+            <a href="https://t.me/nu_boardgames" target="_blank">
+                https://t.me/nu_boardgames
+            </a>
+            <br>
+
+            Our Instagram Page:
+            <a href="https://instagram.com/nu.boardgames" target="_blank">
+                nu.boardgames
+            </a>
+        </p>
+        <a href="index.html" class="btn btn-primary">Back to Home</a>
+    </div>
+    
+</section>
+
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>🎲 Board Game Club</h4>
+                    <p>A welcoming home for everyone who loves great games and great company.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="games.html">Games</a><br>
+                        <a href="videos.html">Promo Videos</a><br>
+                        <a href="events.html">Events</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <p>
+                        
+
+            Our Telegram Channel:
+            <a href="https://t.me/nu_boardgames" target="_blank">
+                https://t.me/nu_boardgames
+            </a>
+            <p>Our Instagram Page: </p>
+            <a href="https://instagram.com/nu.boardgames" target="_blank">
+                nu.boardgames
+            </a>
+            
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NU Board Games Club. 
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

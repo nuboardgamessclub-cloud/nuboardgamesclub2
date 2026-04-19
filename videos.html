@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game Club — Promo Videos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         NAVIGATION BAR
+         ===================================================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="nav-logo-icon">🎲</span>
+                Board Game Club
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu"
+                    onclick="document.getElementById('navLinks').classList.toggle('show')">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="videos.html" class="active">Promo Videos</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- =====================================================================
+         PAGE HEADER
+         ===================================================================== -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="display-font">Promotional Videos</h1>
+            <p>See what our club is all about — highlights, behind-the-scenes, and community moments.</p>
+        </div>
+    </header>
+
+
+    <!-- =====================================================================
+         VIDEO GRID — 3 YOUTUBE SLOTS
+
+         HOW TO ADD/CHANGE A VIDEO:
+         1. From a YouTube URL like https://www.youtube.com/watch?v=VIDEO_ID
+            take the VIDEO_ID part.
+         2. Paste it into the src so it becomes:
+            src="https://www.youtube.com/embed/VIDEO_ID"
+         3. Update the <h3> title and <p> description if you like.
+         ===================================================================== -->
+    <section>
+        <div class="container">
+            <div class="videos-grid">
+
+
+                <!-- =============== VIDEO 1 =============== -->
+                <article class="video-card">
+                    <div class="video-wrapper">
+                        <!-- REPLACE the src below with your YouTube embed URL -->
+                        <iframe
+  
+    src="https://www.youtube.com/embed/oHunDAxgDLI"
+    title="Video 2"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+</iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Choosing what to play with friends...</h3>
+                        
+                    </div>
+                </article>
+
+
+                <!-- =============== VIDEO 2 =============== -->
+                <article class="video-card">
+                    <div class="video-wrapper">
+                        <!-- REPLACE the src below with your YouTube embed URL -->
+                        <iframe
+                            src="https://www.youtube.com/embed/RFQUXHQYFkY"
+    title="Video 3"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Join our weekly game nights!</h3>
+                       
+                    </div>
+                </article>
+
+
+                <!-- =============== VIDEO 3 =============== -->
+                <article class="video-card">
+                    <div class="video-wrapper">
+                        <!-- REPLACE the src below with your YouTube embed URL -->
+                        <iframe
+    src="https://www.youtube.com/embed/02w2vp2Tr-A"
+    title="Video 4"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Century: Golem Edition, Rules Explained</h3>
+                        
+                    </div>
+                </article>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         CTA
+         ===================================================================== -->
+    <section class="cta">
+        <div class="container">
+            <h2>Want to appear in our next video?</h2>
+            <p>Come to an event and join the fun. You might just be a star in our next highlight reel!</p>
+            <a href="events.html" class="btn btn-primary">See Upcoming Events</a>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>🎲 Board Game Club</h4>
+                    <p>A welcoming home for everyone who loves great games and great company.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="games.html">Games</a><br>
+                        <a href="videos.html">Promo Videos</a><br>
+                        <a href="events.html">Events</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    Our Telegram Channel:
+            <a href="https://t.me/nu_boardgames" target="_blank">
+                https://t.me/nu_boardgames
+            </a>
+            <p>Our Instagram Page: </p>
+            <a href="https://instagram.com/nu.boardgames" target="_blank">
+                nu.boardgames
+            </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NU Board Games Club. 
+        </div>
+    </footer>
+
+</body>
+</html>
